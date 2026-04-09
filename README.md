@@ -28,14 +28,14 @@ https://wall-calendar-psi-eight.vercel.app/
 > Replace these placeholder images with your actual project screenshots.
 
 - **Desktop view**
-  - `![Desktop Screenshot](./screenshots/desktop.png)`
-- **Mobile view**
-  - `![Mobile Screenshot](./screenshots/mobile.png)`
-- **Dark mode**
-  - `![Dark Mode Screenshot](./screenshots/dark-mode.png)`
-- **Animation**
-  - `![Animation Screenshot](./screenshots/animation.gif)`
+  <img width="1908" height="843" alt="image" src="https://github.com/user-attachments/assets/7cbf6363-3d70-42ad-a9a4-23935a8e52c6" />
+  <img width="1919" height="747" alt="image" src="https://github.com/user-attachments/assets/d16f3fad-676e-44f6-95dc-a9c73a80b601" />
+  <img width="1913" height="738" alt="image" src="https://github.com/user-attachments/assets/6573ea9f-323b-4367-a902-af453ac8837c" />
 
+- **Mobile view**
+  - <img width="380" height="788" alt="image" src="https://github.com/user-attachments/assets/79a47696-052e-49fd-b8c8-dca6a3e62046" />
+    <img width="373" height="784" alt="image" src="https://github.com/user-attachments/assets/907f2e62-d259-4958-9aec-aba2fe070758" />
+    <img width="382" height="783" alt="image" src="https://github.com/user-attachments/assets/6d92dc40-67bf-4796-86ee-9d7d8da10152" />
 ---
 
 ## 🛠️ Tech Stack
