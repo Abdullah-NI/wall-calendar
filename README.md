@@ -6,6 +6,8 @@ A polished, interactive wall calendar web app built with React, Tailwind CSS, Fr
 This project solves the gap between static calendar layouts and an engaging, usable planner interface. It blends tactile motion, responsive design, and persistence so users can navigate months, mark holidays, add notes, and manage planning with the confidence of a real paper calendar.
 
 ---
+## Live Demo
+https://wall-calendar-psi-eight.vercel.app/
 
 ## 🚀 Features
 
@@ -100,7 +102,6 @@ The UI maintains usability from large monitors down to small phone screens.
 src/
   app/
     App.jsx
-    App.tsx
     components/
       Calendar.jsx
       CalendarGrid.jsx
@@ -109,7 +110,7 @@ src/
       Notes.jsx
       SwipeWrapper.jsx
       ThemeToggle.jsx
-      figma/
+      ui/
         ImageWithFallback.tsx
   contexts/
     ThemeContext.jsx
